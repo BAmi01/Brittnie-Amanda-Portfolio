@@ -2,7 +2,7 @@
 
 An editorial, magazine-style personal portfolio for Brittnie Amanda, Project Manager. The page is organized like a manila file folder, with folder-tab navigation, an interactive career timeline, and expandable case study cards.
 
-**Live site:** `https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/` *(replace after deploying)*
+**Live site:** `https://bami01.github.io/Brittnie-Amanda-Portfolio/` 
 
 ## Features
 
